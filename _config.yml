@@ -7,11 +7,11 @@
 
 
 # Site Settings
-title                    : Your Name
-name                     : Your Name
+title                    : Avery Fiore
+name                     : Avery Fiore
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
+description              : "Electrical and computer engineering student at Cornell. I like to work at the intersection of mechanical and electrical engineering."
 
 # Theme and Style
 theme: jekyll-theme-minimal
