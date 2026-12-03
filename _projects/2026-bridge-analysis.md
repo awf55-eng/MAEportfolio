@@ -266,9 +266,9 @@ Based on the calculated formulas for deflection as a function of E and A, the wa
 
 ## Material and Weight Calculations
 
-The next step is to identify limiting factors. According to the project's instructions, the maximum allowed deflection is 25mm and the minimum factor of safety for the design is 2.0. However, the expectation is that the mass of the bridge's members are to be included in the final design's calculations. Therefore, in this initial step, the limitations will be changed to a maximum deflection of 20mm and a factor of safety of 2.4, to provide a 20% margin on both factors. 
+The next step is to identify limiting factors. According to the project's instructions, the maximum allowed deflection is 25mm and the minimum factor of safety for the design is 2.0. However, the expectation is that the mass of the bridge's members are to be included in the final design's calculations. Therefore, in this initial step, the limitations will be changed to a maximum deflection of 23.75mm and a factor of safety of 2.1, to provide a 5% margin on both factors. 
 
-The following tables were written and computed in an excel spreadsheet. The reference tables take values solved from earlier, the statics textbook, and the internet for timber σy. (Note the timber σy value used is a conservative value) The values for area and weight were then calculated from the reference values against each limiting factor. 
+The following tables were written and computed in an <a href="https://docs.google.com/spreadsheets/d/11tNdbeQDGTsUB1GzzMujkHSs1i9aNsW7St0HHliHtug/edit?gid=0#gid=0">google sheets spreadsheet</a>. The reference tables take values solved from earlier, the statics textbook, and the internet for timber σy. (Note the timber σy value used is a "conservative" estimate, but such a value does not technically exist because wood behaves differently from metal.) The values for area and weight were then calculated from the reference values against each limiting factor. 
 
 <h3>Material Properties</h3>
 <table>
@@ -283,21 +283,21 @@ The following tables were written and computed in an excel spreadsheet. The refe
   <tbody>
     <tr>
       <td><strong>Aluminium 6061-T6</strong></td>
-      <td>7.000e10</td>
-      <td>2.710e03</td>
-      <td>2.400e08</td>
+      <td>7.000(10<sup>10</sup>)</td>
+      <td>2.710(10<sup>3</sup>)</td>
+      <td>2.400(10<sup>8</sup>)</td>
     </tr>
     <tr>
       <td><strong>Steel ASTM-A709 Grade 345</strong></td>
-      <td>2.000e11</td>
-      <td>7.860e03</td>
-      <td>3.450e08</td>
+      <td>2.000(10<sup>11</sup>)</td>
+      <td>7.860(10<sup>3</sup>)</td>
+      <td>3.450(10<sup>8</sup>)</td>
     </tr>
     <tr>
       <td><strong>Timber, Douglas Fir</strong></td>
-      <td>1.300e10</td>
-      <td>4.700e02</td>
-      <td>4.000e07</td>
+      <td>1.300(10<sup>10</sup>)</td>
+      <td>4.700(10<sup>2</sup>)</td>
+      <td>4.000(10<sup>7</sup>)</td>
     </tr>
   </tbody>
 </table>
@@ -314,31 +314,27 @@ The following tables were written and computed in an excel spreadsheet. The refe
   </thead>
   <tbody>
     <tr>
-      <td><strong>Deflection(E, A) (km)</strong></td>
-      <td>=261.14/EA</td>
-      <td>=238.64/EA</td>
-      <td>=216.57/EA</td>
-    </tr>
-    <tr>
-      <td><strong>FOS(&sigma;<sub>y</sub>, A)</strong></td>
-      <td colspan="3" style="text-align: center;">=&sigma;<sub>y</sub>A / F<sub>Max</sub></td>
+      <td><strong>Deflection Constant C (k)</strong></td>
+      <td>2.611(10<sup>2</sup>)</td>
+      <td>2.386(10<sup>2</sup>)</td>
+      <td>2.166(10<sup>2</sup>)</td>
     </tr>
     <tr>
       <td><strong>F<sub>max</sub> (kN)</strong></td>
-      <td>11.25</td>
-      <td>11.25</td>
-      <td>10</td>
+      <td>1.125(10<sup>1</sup>)</td>
+      <td>1.125(10<sup>1</sup>)</td>
+      <td>1.000(10<sup>1</sup>)</td>
     </tr>
     <tr>
       <td><strong>L<sub>total</sub> (m)</strong></td>
-      <td>46.97</td>
-      <td>46.97</td>
-      <td>36.97</td>
+      <td>4.697(10<sup>1</sup>)</td>
+      <td>4.697(10<sup>1</sup>)</td>
+      <td>3.697(10<sup>1</sup>)</td>
     </tr>
   </tbody>
 </table>
 
-<h3>Deflection Limiting Factor of 20mm</h3>
+<h3>Deflection Limiting Factor of 23.75mm</h3>
 <table>
   <thead>
     <tr>
@@ -354,47 +350,47 @@ The following tables were written and computed in an excel spreadsheet. The refe
     </tr>
     <tr>
       <td>Aluminium</td>
-      <td>1.865e-04</td>
-      <td>1.705e-04</td>
-      <td>1.547e-04</td>
+      <td>1.571(10<sup>-4</sup>)</td>
+      <td>1.435(10<sup>-4</sup>)</td>
+      <td>1.303(10<sup>-4</sup>)</td>
     </tr>
     <tr>
       <td>Steel</td>
-      <td>6.529e-05</td>
-      <td>5.966e-05</td>
-      <td>5.414e-05</td>
+      <td>5.498(10<sup>-5</sup>)</td>
+      <td>5.024(10<sup>-5</sup>)</td>
+      <td>4.559(10<sup>-5</sup>)</td>
     </tr>
     <tr>
       <td>Timber</td>
-      <td>1.004e-03</td>
-      <td>9.178e-04</td>
-      <td>8.330e-04</td>
+      <td>8.458(10<sup>-4</sup>)</td>
+      <td>7.729(10<sup>-4</sup>)</td>
+      <td>7.014(10<sup>-4</sup>)</td>
     </tr>
     <tr>
       <th colspan="4" style="text-align: center; background-color: #f4f4f4;">Weight (kg)</th>
     </tr>
     <tr>
       <td>Aluminium</td>
-      <td>23.74</td>
-      <td>21.70</td>
-      <td>15.50</td>
+      <td>1.999(10<sup>1</sup>)</td>
+      <td>1.827(10<sup>1</sup>)</td>
+      <td>1.305(10<sup>1</sup>)</td>
     </tr>
     <tr>
       <td>Steel</td>
-      <td>24.10</td>
-      <td>22.03</td>
-      <td>15.73</td>
+      <td>2.030(10<sup>1</sup>)</td>
+      <td>1.855(10<sup>1</sup>)</td>
+      <td>1.325(10<sup>1</sup>)</td>
     </tr>
     <tr>
       <td>Timber</td>
-      <td>22.17</td>
-      <td>20.26</td>
-      <td>14.47</td>
+      <td>1.867(10<sup>1</sup>)</td>
+      <td>1.706(10<sup>1</sup>)</td>
+      <td>1.219(10<sup>1</sup>)</td>
     </tr>
   </tbody>
 </table>
 
-<h3>Factor of Safety Limiting Factor of 2.4</h3>
+<h3>Factor of Safety Limiting Factor of 2.1</h3>
 <table>
   <thead>
     <tr>
@@ -410,51 +406,51 @@ The following tables were written and computed in an excel spreadsheet. The refe
     </tr>
     <tr>
       <td>Aluminium</td>
-      <td>1.125e-04</td>
-      <td>1.125e-04</td>
-      <td>1.000e-04</td>
+      <td>9.844(10<sup>-5</sup>)</td>
+      <td>9.844(10<sup>-5</sup>)</td>
+      <td>8.750(10<sup>-5</sup>)</td>
     </tr>
     <tr>
       <td>Steel</td>
-      <td>7.826e-05</td>
-      <td>7.826e-05</td>
-      <td>6.957e-05</td>
+      <td>6.848(10<sup>-5</sup>)</td>
+      <td>6.848(10<sup>-5</sup>)</td>
+      <td>6.087(10<sup>-5</sup>)</td>
     </tr>
     <tr>
       <td>Timber</td>
-      <td>6.750e-04</td>
-      <td>6.750e-04</td>
-      <td>6.000e-04</td>
+      <td>5.906(10<sup>-4</sup>)</td>
+      <td>5.906(10<sup>-4</sup>)</td>
+      <td>5.250(10<sup>-4</sup>)</td>
     </tr>
     <tr>
       <th colspan="4" style="text-align: center; background-color: #f4f4f4;">Weight (kg)</th>
     </tr>
     <tr>
       <td>Aluminium</td>
-      <td>14.32</td>
-      <td>14.32</td>
-      <td>10.02</td>
+      <td>1.253(10<sup>1</sup>)</td>
+      <td>1.253(10<sup>1</sup>)</td>
+      <td>8.767(10<sup>0</sup>)</td>
     </tr>
     <tr>
       <td>Steel</td>
-      <td>28.89</td>
-      <td>28.89</td>
-      <td>20.21</td>
+      <td>2.528(10<sup>1</sup>)</td>
+      <td>2.528(10<sup>1</sup>)</td>
+      <td>1.769(10<sup>1</sup>)</td>
     </tr>
     <tr>
       <td>Timber</td>
-      <td>14.90</td>
-      <td>14.90</td>
-      <td>10.43</td>
+      <td>1.304(10<sup>1</sup>)</td>
+      <td>1.304(10<sup>1</sup>)</td>
+      <td>9.122(10<sup>0</sup>)</td>
     </tr>
   </tbody>
 </table>
 
-Based on the highest computed weight for each bridge type and material and limiting factor, the best material and bridge type is Timber for the Warren Truss (0.01447kg added). Apparently Steel for the Howe Truss is the worst option (0.02889 kg added).
+Based on the highest computed weight for each bridge type and material and limiting factor, the best material and bridge type is Timber for the Warren Truss (12.19 kg added). Apparently Steel for the Howe Truss is the worst option (25.28 kg added).
 
 ## Final Design Verification
 
-The cross section of the Warren Truss with Timber is 8.330(10<sup>&minus;4</sup>) m<sup>2</sup> according to the Deflection Limiting Factor of 20mm table. If the best material had been a metal, the recommendation would have been to use hollowed rectangular beams. However, given that wood behave very differently, and the estimate for its yield strength is based on a solid wooden beam, the recommendation is to use a solid rectangular beam. Taking that cross section area, and solving for the side length yields 28.862mm, which is used for the final design render. 
+The cross section of the Warren Truss with Timber is 7.014(10<sup>&minus;4</sup>) m<sup>2</sup> according to the Deflection Limiting Factor of 23.75mm table. If the best material had been a metal, the recommendation would have been to use hollowed rectangular beams. However, given that wood behave differently, and the estimate for its yield strength is based on a solid wooden beam, the recommendation is to use a solid rectangular beam. Taking that cross section area, and solving for the side length yields 26.48mm, which is used for the final design render. 
 
 Solving for the additional forces applied by the weight of the timber is done by multiplying the length (of each member) by area by density by acceleration due to gravity. This represents the force applied at the center of each member, which is then divided in half and applied at each pin. This leads to a new free body diagram and all of the subsequent calculations. 
 
@@ -505,11 +501,11 @@ Solving for the additional forces applied by the weight of the timber is done by
   </a>
 </div>
 
-The final deflection for this bridge design is calculated at 20.28mm. The additional weight of the members barely increased the deflection of the bridge. The factor of safety for this bridge design is 3.286, which is to be expected as the limiting factor is the deflection of the bridge rather than the minimum factor of safety of 2. 
+The final deflection for this bridge design is calculated at 24.05mm. The additional weight of the members barely increased the deflection of the bridge. The factor of safety for this bridge design is 2.769, which is to be expected as the limiting factor is the deflection of the bridge rather than the minimum factor of safety of 2. 
 
 ## Final Design 
 
-With all design constraints met, the final design is drawn above. The truss utilizes the original dimensions presented for the warren truss. The cross section area of each beam is 8.330(10<sup>&minus;4</sup>) m<sup>2</sup>, made of a rectangular prism with 28.862mm sides, and the beams use the material Timber (Douglas Fir).
+With all design constraints met, the final design is drawn above. The truss utilizes the original dimensions presented for the warren truss. The cross section area of each beam is 7.014(10<sup>&minus;4</sup>) m<sup>2</sup>, made of a rectangular prism with 26.48mm sides, and the beams use the material Timber (Douglas Fir).
 
 <style>
 .single-model-card {
@@ -597,11 +593,4 @@ For a CAD render of the design, see below.
   </a>
 </div>
 
-Admittedly, a 20% margin on the limiting factors might have been excessive. However, the bridge is simply even more safe!
-
-
-
-
-
-
-
+Admittedly, a 5% margin on the limiting factors might have been excessive. However, the bridge is simply even more safe!
