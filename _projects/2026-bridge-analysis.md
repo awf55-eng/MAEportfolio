@@ -22,11 +22,11 @@ The exact design specifications given were as follows:
 | Bridge span                             | 12m                                     |
 | Truss height                            | 2.0-3.0m                                |
 | Bridge width                            | 2.0m                                    |
-| Maiximum vertical load                  | 12m                                     |
-| Minimum factor of safety                | 2.0-3.0m                                |
-| Maximum allowable vertical deflection   | 2.0m                                    |
-| Support conditions                      | 2.0-3.0m                                |
-| Structural configuration                | 2.0m                                    |
+| Maiximum vertical load                  | 30kN                                    |
+| Minimum factor of safety                | 2.0                                     |
+| Maximum allowable vertical deflection   | 25mm                                    |
+| Support conditions                      | Pin and Roller                          |
+| Structural configuration                | Planar, Pin-Jointed Truss               |
 
 ## Loading Conditions
 
