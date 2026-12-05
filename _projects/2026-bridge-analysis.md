@@ -89,7 +89,7 @@ kN total vertical load.
   </a>
 </div>
  
-Generally, the 3 classic, simple truss designs to try are the Howe truss, Pratt truss, and Warren truss designs. In the above images, I decided to make the the bottom of the bridge have a length of 12m and the height of the bridge have a length of 2m. This makes isosceles triangles span the length of each bridge design.
+Generally, the 3 classic, simple truss designs to try are the Howe truss, Pratt truss, and Warren truss designs. In the above images, I decided to make the bottom of the bridge have a length of 12m and the height of the bridge have a length of 2m. This makes isosceles triangles span the length of each bridge design.
 
 ## Free Body Diagrams
 
